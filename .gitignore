@@ -1,0 +1,39 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Dependencias
+*.egg-info/
+dist/
+build/
+
+# Variables de entorno y secretos
+.env
+.env.local
+*.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Datos locales (textos de prueba con info sensible)
+sample_text.txt
+
+# Base de datos Neo4j (datos locales, no van al repo)
+data/
